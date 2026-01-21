@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "508652675939",
+    "project_id": "chatsync-5363a",
+    "storage_bucket": "chatsync-5363a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508652675939:android:d770c1567a07a5ce39e956",
+        "android_client_info": {
+          "package_name": "com.example.chatsync"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa3apGsYHDcSx_wTdI3vFKw07O_zrhEdQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
